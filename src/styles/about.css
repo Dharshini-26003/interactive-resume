@@ -1,56 +1,19 @@
 .about-sec {
-  background-color: #f9f9f9;
-  padding: 1rem;
-  border-radius: 8px;
-  border-left: 4px solid #868686;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-  max-width: 800px;
-  margin: 0px auto;
-  transition: box-shadow 0.3s ease;
-  box-sizing: border-box;
-}
-
-.about-sec:hover {
-  box-shadow: 0 4px 8px rgba(0,0,0,0.15);
+  padding: clamp(1rem, 2.5vw, 1.8rem);
+  margin: 0;
+  text-align: left;
 }
 
 .about-sec h2 {
-  color: #333;
-  margin-bottom: 10px;
-  text-align: center;
-  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-}
-
-/* This is your existing text style */
-.about-sec p {
-  color: #555;
-  line-height: 1.6;
-  margin-bottom: 10px;
+  color: #213547;
+  margin: 0 0 0.7rem;
   text-align: left;
+  font-size: clamp(1.4rem, 2.2vw, 1.7rem);
+}
+
+.about-sec p {
+  color: var(--text-muted);
+  margin: 0 0 0.8rem;
   font-weight: 400;
-  font-size: 1.1rem;
-  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
-}
-
-/* 📱 Mobile Fixes */
-@media (max-width: 768px) {
-  .about-sec {
-    padding: 15px;
-    margin: 10px;
-  }
-
-  .about-sec h2 {
-    font-size: 1.5rem;
-  }
-
-  .about-sec p {
-    font-size: 1rem;
-    text-align: justify; /* Optional: Better readability on mobile */
-  }
-}
-
-@media (max-width: 480px) {
-  .about-sec p {
-    font-size: 0.95rem;
-  }
+  font-size: clamp(0.98rem, 1.7vw, 1.06rem);
 }

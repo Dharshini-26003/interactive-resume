@@ -1,83 +1,59 @@
 .project-sec {
-  background-color: #f5f5f5;
-  padding: 1px; /* Reduced from 20px */
-  border-radius: 20px;
-  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-  max-width: 800px;
-  margin: 0 auto;
-  transition: box-shadow 0.3s ease;
+  padding: clamp(1rem, 2.5vw, 1.8rem);
   color: #333;
 }
 
-.project-sec h2 {
-  font-size: 1.5rem;
-  border-bottom: 2px solid #0b8200;
-  padding-bottom: 5px;
-  margin-bottom: 1rem;
-  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+.project-sec h2,
+.section h2 {
+  text-align: left;
+  font-size: clamp(1.35rem, 2.2vw, 1.7rem);
+  border-bottom: 2px solid var(--accent);
+  padding-bottom: 0.3rem;
+  margin: 0 0 1rem;
+}
+
+.section {
+  margin: 0;
+  max-width: 100%;
+  padding: 0;
+  background-color: transparent;
+  color: #333;
+  text-align: left;
+  box-sizing: border-box;
 }
 
 .project-list {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 5px;
-  background-color: #f0f0f0;
+  padding: 1rem;
+  margin-bottom: 0.9rem;
+  background-color: #f7fafc;
+  border: 1px solid #dbe4ec;
   border-radius: 10px;
-  gap: 1rem; /* Add spacing between projects */
+  gap: 0.5rem;
+  overflow-wrap: anywhere;
 }
 
 .project-list h3 {
-  margin: 0.5rem 0;
-  font-size: 1.2rem;
-  font-weight: 500;
-  color: #333;
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1f2937;
   text-align: left;
 }
 
-.project-list p {
-  margin: 0.3rem 0;
-  font-size: 1rem;
-  font-weight: 300;
+.project-list p,
+.project-list span,
+.project-list ul li,
+.project-list li {
+  margin: 0.2rem 0;
+  font-size: 0.98rem;
+  font-weight: 400;
   text-align: left;
+  color: #4b5563;
 }
 
-.project-list ul {
-  margin-left: 1rem;
-  padding-left: 0.5rem;
-}
-
-.project-list ul li {
-  list-style-type: disc;
-  margin-top: 5px;
-  font-weight: 300;
-  text-align: left;
-}
-
-.project-list strong {
-  display: block;
-  margin-bottom: 0.2rem;
-  font-weight: 500;
-}
-
-.project-list span {
-  display: block;
-  font-weight: 300;
-  text-align: left;
-}
-
-/* 📱 Responsive tweaks */
-@media (max-width: 600px) {
-  .project-sec {
-    padding: 0.5rem;
-  }
-
-  .project-list h3 {
-    font-size: 1rem;
-  }
-
-  .project-list p,
-  .project-list ul li {
-    font-size: 0.95rem;
-  }
+.project-list li {
+  list-style-position: inside;
 }
